@@ -6,14 +6,14 @@ int main() {
 
     std::cout << "Instant Wallet " << std::endl;
     
-    // 1. Player gets 10 rupees
+    // Player gets 10 rupees
     std::cout << "[ACTION] Gaining 10 rupees!" << std::endl;
     myWallet.virtual_credit(10);
 
-    // 2. Check balance right away
+    // Check balance right away
     std::cout << "[INFO] Virtual balance: " << myWallet.balance() << std::endl;
 
-    // 3. Try to buy sword (8 rupees) IMMEDIATELY
+    // Try to buy sword (8 rupees) IMMEDIATELY
     std::cout << "[ACTION] Buying sword (8 rupees)..." << std::endl;
     
     if (myWallet.virtual_debit(8)) {
@@ -31,3 +31,4 @@ int main() {
     return 0;
 
 }
+
