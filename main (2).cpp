@@ -4,7 +4,7 @@
 int main() {
     Wallet myWallet;
 
-    std::cout << "--- Final Test: Instant Wallet ---" << std::endl;
+    std::cout << "Instant Wallet " << std::endl;
     
     // 1. Player gets 10 rupees
     std::cout << "[ACTION] Gaining 10 rupees!" << std::endl;
@@ -22,11 +22,12 @@ int main() {
         std::cout << ">> FAIL: Not enough money." << std::endl;
     }
 
-    std::cout << "[INFO] Remaining virtual balance: " << myWallet.balance() << std::endl;
+    std::cout << "Remaining virtual balance: " << myWallet.balance() << std::endl;
 
-    std::cout << "\n--- Physical animations continue in background ---" << std::endl;
+    std::cout << "\nPhysical animations continue in background" << std::endl;
     // The program won't exit until coins finish dropping
     // Handled by the destructor in wallet.cpp
     
     return 0;
+
 }
